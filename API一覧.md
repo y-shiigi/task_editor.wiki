@@ -9,3 +9,4 @@
 | led | led | 対象のSendNo, スクリプト番号 | led : 3,1 | 台車LEDを制御する。左の例だと右前LEDのスクリプト１を実行する |
 | set_inflation | value | inflationサイズ[m] | value : 0.2 | costmapのinflationを設定する |
 | set_max_vel | value | x速度[m/sec],y速度[m/sec],theta速度[rad/sec] | value : 0.5,0.5,0.8 | 自律移動時の最大速度を設定する |
+| marker | marker | マーカー名 | marker : ar_marker_0 | 指定したマーカー名の正面0.1[m]付近まで接近する |
